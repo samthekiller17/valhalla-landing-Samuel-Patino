@@ -319,13 +319,89 @@ h3 {
 }
 
 .services .service-layout {
-    grid-template-columns: 1.1fr 1fr;   /* texto | lista */
+    grid-template-columns: 1.1fr 1fr;
     gap: 3rem;
     align-items: center;
 }
 
 .services-content p:not(.eyebrow) {
     color: var(--color-muted);
+}
+
+.faq-section {
+    background: var(--color-surface);
+}
+
+.faq-header {
+    margin-bottom: 2.5rem;
+}
+
+.faq-section .faq-grid {
+    grid-template-columns: 1.3fr 1fr;
+    gap: 4rem;
+    align-items: center;
+}
+
+
+.faq-list {
+    border-top: 1px solid rgb(255 255 255 / 12%);
+}
+
+.faq-list details {
+    border-bottom: 1px solid rgb(255 255 255 / 12%);
+}
+
+.faq-list summary {
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1.1rem 0;
+    cursor: pointer;
+    color: var(--color-text);
+    font-weight: 600;
+    list-style: none;
+}
+
+
+.faq-list summary::-webkit-details-marker {
+    display: none;
+}
+
+
+.faq-list summary::after {
+    content: "+";
+    display: grid;
+    flex: 0 0 1.5rem;
+    width: 1.5rem;
+    height: 1.5rem;
+    place-items: center;
+    border-radius: 50%;
+    background: var(--color-accent);
+    color: var(--color-on-accent);
+    font-weight: 700;
+    line-height: 1;
+}
+
+
+.faq-list details[open] summary::after {
+    content: "−";
+}
+
+.faq-list p {
+    margin: 0 0 1.1rem;
+    padding-right: 2.5rem;
+    color: var(--color-muted);
+}
+
+
+
+.newsletter h2 {
+    font-size: clamp(1.6rem, 3vw, 2.2rem);
+}
+
+.newsletter .newsletter-form {
+    margin-inline: 0;
 }
 
 
