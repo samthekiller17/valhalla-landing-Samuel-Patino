@@ -85,14 +85,14 @@ h3 {
 }
 
 .eyebrow {
-  display: inline-block;
-  margin-bottom: .75rem;
-  padding: .45rem 1.1rem;
-  color: var(--color-accent);
-  background-color: rgb(255 255 255 / 6%);
-  border-radius: var(--radius-pill);
-  font-size: .9rem;
-  font-weight: 500;
+    display: inline-block;
+    margin-bottom: .75rem;
+    padding: .45rem 1.1rem;
+    color: var(--color-accent);
+    background-color: rgb(255 255 255 / 6%);
+    border-radius: var(--radius-pill);
+    font-size: .9rem;
+    font-weight: 500;
 }
 
 .sr-only {
@@ -257,14 +257,14 @@ h3 {
     background: #101722;
 }
 
-.about-content > p:not(.eyebrow),
-.services > p:not(.eyebrow),
+.about-content>p:not(.eyebrow),
+.services>p:not(.eyebrow),
 .newsletter p:not(.eyebrow) {
-  color: var(--color-muted);
+    color: var(--color-muted);
 }
 
 .button-link {
-  margin-top: .6rem;
+    margin-top: .6rem;
 }
 
 .about .two-columns {
@@ -284,38 +284,38 @@ h3 {
 }
 
 .services {
-  background: linear-gradient(180deg, #111a21, var(--color-bg));
+    background: linear-gradient(180deg, #111a21, var(--color-bg));
 }
 
 .service-list {
-  display: grid;
-  gap: 1rem;
-  padding: 0;
-  margin: 0;
-  list-style: none;
+    display: grid;
+    gap: 1rem;
+    padding: 0;
+    margin: 0;
+    list-style: none;
 }
 
 .service-list li {
-  display: flex;
-  gap: 1rem;
+    display: flex;
+    gap: 1rem;
 }
 
 .service-list p {
-  margin-bottom: 0;
-  color: var(--color-muted);
-  font-size: .94rem;
+    margin-bottom: 0;
+    color: var(--color-muted);
+    font-size: .94rem;
 }
 
 .service-icon {
-  display: grid;
-  flex: 0 0 2.4rem;
-  width: 2.4rem;
-  height: 2.4rem;
-  place-items: center;
-  border-radius: 50%;
-  background: var(--color-accent);
-  color: var(--color-on-accent);
-  font-weight: 700;
+    display: grid;
+    flex: 0 0 2.4rem;
+    width: 2.4rem;
+    height: 2.4rem;
+    place-items: center;
+    border-radius: 50%;
+    background: var(--color-accent);
+    color: var(--color-on-accent);
+    font-weight: 700;
 }
 
 .services .service-layout {
@@ -404,4 +404,121 @@ h3 {
     margin-inline: 0;
 }
 
+.testimonials {
+    overflow: hidden;
+}
+
+
+
+.testimonials-header {
+    display: flex;
+    flex-wrap: wrap;
+    
+    gap: 1.5rem;
+    align-items: flex-end;
+    justify-content: space-between;
+    margin-bottom: 2rem;
+}
+
+.testimonials-header h2 {
+    margin-bottom: 0;
+}
+
+.testimonial-nav {
+    display: flex;
+    gap: .6rem;
+}
+
+.testimonial-nav a {
+    display: grid;
+    width: 2.75rem;
+    height: 2.75rem;
+    place-items: center;
+    border-radius: 50%;
+    background: var(--color-surface);
+    color: var(--color-text);
+    font-weight: 600;
+}
+
+.testimonial-nav a:hover {
+    background: var(--color-accent);
+    color: var(--color-on-accent);
+}
+
+
+.testimonial-grid {
+    display: flex;
+    
+    gap: 1rem;
+    overflow-x: auto;
+    
+    scroll-snap-type: x mandatory;
+    
+    padding-bottom: 1rem;
+    
+    scrollbar-width: thin;
+    
+    scrollbar-color: var(--color-accent) transparent;
+}
+
+.testimonial-card {
+    flex: 0 0 min(340px, 85%);
+    
+    scroll-snap-align: start;
+    
+    padding: 1.5rem;
+    border: 1px solid rgb(255 255 255 / 10%);
+    border-radius: var(--radius-card);
+    background: var(--color-surface);
+}
+
+.testimonial-card:first-child {
+    background: var(--color-accent);
+    color: var(--color-on-accent);
+}
+
+
+
+.testimonial-person {
+    display: flex;
+    gap: .9rem;
+    align-items: center;
+}
+
+.avatar {
+    display: grid;
+    flex: 0 0 3rem;
+    width: 3rem;
+    height: 3rem;
+    place-items: center;
+    border-radius: 50%;
+    background: #46526a;
+    color: white;
+    font-size: .75rem;
+    font-weight: 700;
+}
+
+.testimonial-card:first-child .avatar {
+    background: #91a869;
+}
+
+.testimonial-person h3 {
+    font-size: 1.15rem;
+    font-weight: 500;
+}
+
+.role {
+    margin-bottom: 0;
+    color: var(--color-muted);
+    font-size: .85rem;
+}
+
+.testimonial-card:first-child .role {
+    color: #354225;
+}
+
+.testimonial-card blockquote {
+    margin: 1.25rem 0 0;
+    font-size: .94rem;
+}
 
