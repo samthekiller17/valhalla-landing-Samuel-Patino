@@ -120,3 +120,41 @@ h3 {
 .skip-link:focus {
   transform: translateY(0);
 }
+
+.site-header {
+  z-index: 2;
+  top: 0;
+  border-bottom: 1px solid rgb(255 255 255 / 8%);
+  background: rgb(13 18 28 / 92%);
+}
+
+.nav-wrap {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 4.5rem;
+}
+
+.brand {
+  font-size: 1.35rem;
+  font-weight: 700;
+  letter-spacing: -.06em;
+}
+
+.brand span {
+  color: var(--color-accent);
+}
+
+.site-nav {
+  display: flex;
+  gap: 1rem;
+  overflow-x: auto;
+  color: var(--color-muted);
+  font-size: 1rem;
+  white-space: nowrap;
+}
+
+.site-nav a:hover {
+  color: var(--color-accent);
+}
