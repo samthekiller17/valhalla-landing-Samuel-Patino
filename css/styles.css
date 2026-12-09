@@ -282,3 +282,50 @@ h3 {
     object-fit: cover;
     border-radius: var(--radius-card);
 }
+
+.services {
+  background: linear-gradient(180deg, #111a21, var(--color-bg));
+}
+
+.service-list {
+  display: grid;
+  gap: 1rem;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.service-list li {
+  display: flex;
+  gap: 1rem;
+}
+
+.service-list p {
+  margin-bottom: 0;
+  color: var(--color-muted);
+  font-size: .94rem;
+}
+
+.service-icon {
+  display: grid;
+  flex: 0 0 2.4rem;
+  width: 2.4rem;
+  height: 2.4rem;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--color-accent);
+  color: var(--color-on-accent);
+  font-weight: 700;
+}
+
+.services .service-layout {
+    grid-template-columns: 1.1fr 1fr;   /* texto | lista */
+    gap: 3rem;
+    align-items: center;
+}
+
+.services-content p:not(.eyebrow) {
+    color: var(--color-muted);
+}
+
+
